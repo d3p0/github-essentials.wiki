@@ -1,0 +1,1 @@
+[packtpub.com](https://www.packtpub.com) - [github-essentials](https://github.com/d3p0/github-essentials/)
